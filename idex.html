@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semangat Skripsi Ka Hamna! 🐻</title>
+    <style>
+        /* CSS untuk Tampilan Manis dan Tenang */
+        :root {
+            --color-primary: #FFB3C6; /* Pink Manis */
+            --color-secondary: #C8E6C9; /* Hijau Tenang */
+            --color-text: #4A4A4A;
+            --color-bg: #F9F9F9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        .section {
+            padding: 80px 5%;
+            text-align: center;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.5s ease;
+        }
+
+        /* --- SECTION 1: HERO --- */
+        #hero {
+            background-color: var(--color-secondary);
+            color: white;
+            padding-top: 150px;
+            min-height: 100vh;
+        }
+
+        .main-message {
+            font-size: 3.5em;
+            color: var(--color-primary);
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-out;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .sub-message {
+            font-size: 1.5em;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: var(--color-text);
+        }
+        
+        /* Animasi Beruang (Simple CSS) */
+        .bear-animation {
+            font-size: 4em;
+            margin-top: 30px;
+            animation: bounce 2s infinite ease-in-out;
+            color: #795548; /* Warna cokelat beruang */
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* --- SECTION 2: HEALTH --- */
+        #health {
+            background-color: var(--color-bg);
+        }
+
+        .health-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .health-item {
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            width: 250px;
+            background-color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .health-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 179, 198, 0.3);
+        }
+
+        .health-item h3 {
+            color: var(--color-primary);
+        }
+
+        /* --- SECTION 3: CLOSING --- */
+        #closing {
+            background-color: #FFEEAA; /* Kuning Lembut */
+            min-height: 50vh;
+        }
+
+        .closing-message {
+            font-size: 2.2em;
+            color: #E67E22; /* Warna ceria */
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <section id="hero" class="section">
+        <h1 class="main-message">
+            SEMANGAT KA HAMNA! Skripsimu Pasti Tuntas!
+        </h1>
+        <p class="sub-message">
+            Perjalanan ini mungkin terasa panjang, tapi ingatlah, setiap ketikan adalah langkah menuju toga impian. Kami di sini, selalu mendukungmu dari jauh. *You got this, Captain!*
+        </p>
+        <div class="bear-animation">
+            🐻💻☕
+            <p style="font-size: 0.5em; margin-top: 10px; color: var(--color-text);">Beruang sedang fokus, kamu juga!</p>
+        </div>
+    </section>
+
+    <section id="health" class="section">
+        <h2>💖 Waktunya Rehat Sejenak & Isi Energi</h2>
+        <p style="font-size: 1.2em; max-width: 800px;">
+            Otak yang hebat butuh tubuh yang sehat. Sebentar saja, biarkan dirimu **benar-benar** istirahat. Pekerjaan yang baik lahir dari hati yang bahagia.
+        </p>
+        <div class="health-grid">
+            <div class="health-item">
+                <h3>💧 Minum Air</h3>
+                <p>Jaga hidrasi agar fokus tetap tajam. Tubuhmu butuh air, bukan hanya kafein!</p>
+            </div>
+            <div class="health-item">
+                <h3>🛌 Tidur Cukup</h3>
+                <p>Tidur bukan membuang waktu, tapi investasi untuk ide-ide brilian besok.</p>
+            </div>
+            <div class="health-item">
+                <h3>🚶 Bergerak</h3>
+                <p>Ambil jeda 10 menit, regangkan badan, dan hirup udara segar. *Refresh!*</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="closing" class="section">
+        <h2> AKU Bangga Padamu!</h2>
+        <p class="closing-message">
+            Ingatlah, Ka Hamna, skripsi ini adalah bukti dari ketekunan dan kecerdasanmu. <br>
+            Jalani dengan **tenang** dan **percaya diri**. Kami sudah tidak sabar melihat namamu tertulis di lembar pengesahan.
+        </p>
+        <h1 style="font-size: 4em; color: var(--color-primary);">
+            ❤️ SELAMAT BERJUANG! ❤️
+        </h1>
+    </section>
+
+    <script>
+        // Efek transisi warna background saat scroll (opsional, untuk menambah kesan dinamis)
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= window.innerHeight * 0.7 && rect.bottom >= window.innerHeight * 0.3) {
+                    // Berikan efek sederhana saat seksi terlihat
+                    // (Implementasi animasi lanjutan membutuhkan framework atau CSS yang lebih kompleks)
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
